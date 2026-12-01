@@ -1,7 +1,7 @@
 {
  "day": "2026-12-01",
  "start": 1000.0,
- "realized": -257.56,
+ "realized": -244.37,
  "open": [
   {
    "day": "2026-12-01",
@@ -66,54 +66,6 @@
    "payout": 35.7,
    "start_time": 1796134582,
    "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-01",
-   "time": "2026-12-01T14:15:40.000545+00:00",
-   "scheme": "inside_bar_breakout [15m→30м]",
-   "pair": "NZDUSD",
-   "side": "PUT",
-   "expiry_min": 30,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7409,
-   "contract_id": 22447955839,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1796134584,
-   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 30 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-01",
-   "time": "2026-12-01T14:30:40.000424+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "USDCAD",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.842,
-   "need_pct": 0.7,
-   "contract_id": 22449269659,
-   "buy_price": 20.0,
-   "payout": 36.84,
-   "start_time": 1796135509,
-   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-01",
-   "time": "2026-12-01T14:30:40.000424+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "GBPJPY",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8215,
-   "need_pct": 0.7,
-   "contract_id": 22449271999,
-   "buy_price": 20.0,
-   "payout": 37.08,
-   "start_time": 1796135510,
-   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-01",
@@ -226,6 +178,22 @@
    "payout": 35.7,
    "start_time": 1796136390,
    "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T15:00:40.000388+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7725,
+   "need_pct": 0.7,
+   "contract_id": 22451734379,
+   "buy_price": 20.0,
+   "payout": 35.47,
+   "start_time": 1796137298,
+   "longcode": "Win payout if AUD/USD is strictly higher than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [
@@ -817,12 +785,69 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7409,
+   "contract_id": 22447955839,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796134584,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 30 minutes after contract start time.",
+   "profit": 16.35,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:30:40.000424+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.842,
+   "need_pct": 0.7,
+   "contract_id": 22449269659,
+   "buy_price": 20.0,
+   "payout": 36.84,
+   "start_time": 1796135509,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 16.84,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:30:40.000424+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8215,
+   "need_pct": 0.7,
+   "contract_id": 22449271999,
+   "buy_price": 20.0,
+   "payout": 37.08,
+   "start_time": 1796135510,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 154,
-  "схема уже в сделке": 14
+  "низкая выплата": 180,
+  "схема уже в сделке": 15
  }
 }
