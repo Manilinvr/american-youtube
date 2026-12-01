@@ -1,0 +1,2 @@
+day,time,scheme,pair,side,expiry_min,stake,payout_pct,need_pct,contract_id,buy_price,payout,start_time,longcode,profit,status,exit_spot
+2026-12-01,2026-12-01T10:00:40.000356+00:00,inside_bar_breakout [15m→15м],EURUSD,CALL,15,20.0,0.8185,0.7978,22427388359,20.0,36.13,1796119280,Win payout if EUR/USD is strictly higher than entry spot at 15 minutes after contract start time.,16.13,won,
