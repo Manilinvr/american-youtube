@@ -18,6 +18,22 @@
    "payout": 36.36,
    "start_time": 1796144489,
    "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T17:15:40.000377+00:00",
+   "scheme": "round_number_fade [15m→30м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.8057,
+   "contract_id": 22463108039,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796145381,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -1165,7 +1181,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 199,
+  "низкая выплата": 213,
   "схема уже в сделке": 18
  }
 }
