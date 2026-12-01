@@ -98,6 +98,86 @@
    "payout": 35.73,
    "start_time": 1796133692,
    "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.707,
+   "need_pct": 0.7,
+   "contract_id": 22447949159,
+   "buy_price": 20.0,
+   "payout": 33.87,
+   "start_time": 1796134579,
+   "longcode": "Win payout if AUD/USD is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "AUDUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7,
+   "contract_id": 22447951799,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1796134581,
+   "longcode": "Win payout if AUD/USD is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7,
+   "contract_id": 22447953459,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796134582,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.913,
+   "need_pct": 0.7978,
+   "contract_id": 22447954639,
+   "buy_price": 20.0,
+   "payout": 38.26,
+   "start_time": 1796134584,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T14:15:40.000545+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7409,
+   "contract_id": 22447955839,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796134584,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -580,7 +660,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 107,
-  "схема уже в сделке": 8
+  "низкая выплата": 133,
+  "схема уже в сделке": 11
  }
 }
