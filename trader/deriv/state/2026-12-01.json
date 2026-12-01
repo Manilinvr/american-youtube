@@ -34,6 +34,38 @@
    "payout": 36.36,
    "start_time": 1796145381,
    "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T17:30:40.000365+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.9135,
+   "need_pct": 0.7978,
+   "contract_id": 22464479799,
+   "buy_price": 20.0,
+   "payout": 38.18,
+   "start_time": 1796146279,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-01",
+   "time": "2026-12-01T17:30:40.000365+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7409,
+   "contract_id": 22464482039,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1796146280,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -1181,7 +1213,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 213,
+  "низкая выплата": 220,
   "схема уже в сделке": 18
  }
 }
