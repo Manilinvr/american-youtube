@@ -1,24 +1,8 @@
 {
  "day": "2026-12-02",
  "start": 1000.0,
- "realized": 52.58999999999998,
+ "realized": 68.29999999999998,
  "open": [
-  {
-   "day": "2026-12-02",
-   "time": "2026-12-02T11:15:40.000398+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "USDCAD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.7855,
-   "need_pct": 0.7,
-   "contract_id": 22541756019,
-   "buy_price": 20.0,
-   "payout": 35.71,
-   "start_time": 1796210176,
-   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-02",
    "time": "2026-12-02T11:30:40.000396+00:00",
@@ -851,6 +835,25 @@
    "start_time": 1796211079,
    "longcode": "Win payout if AUD/USD is strictly higher than entry spot at 30 minutes after contract start time.",
    "profit": 15.72,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-02",
+   "time": "2026-12-02T11:15:40.000398+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7855,
+   "need_pct": 0.7,
+   "contract_id": 22541756019,
+   "buy_price": 20.0,
+   "payout": 35.71,
+   "start_time": 1796210176,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": 15.71,
    "status": "won",
    "exit_spot": null
   }
