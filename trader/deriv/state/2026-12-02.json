@@ -1,24 +1,8 @@
 {
  "day": "2026-12-02",
  "start": 1000.0,
- "realized": -26.820000000000007,
+ "realized": -11.120000000000008,
  "open": [
-  {
-   "day": "2026-12-02",
-   "time": "2026-12-02T17:00:40.000399+00:00",
-   "scheme": "bb_fade_range [15m→15м]",
-   "pair": "GBPUSD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.794,
-   "need_pct": 0.7,
-   "contract_id": 22571195839,
-   "buy_price": 20.0,
-   "payout": 35.7,
-   "start_time": 1796230875,
-   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time."
-  },
   {
    "day": "2026-12-02",
    "time": "2026-12-02T17:00:40.000399+00:00",
@@ -2036,12 +2020,31 @@
    "profit": 16.36,
    "status": "won",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-02",
+   "time": "2026-12-02T17:00:40.000399+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.794,
+   "need_pct": 0.7,
+   "contract_id": 22571195839,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796230875,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 15.7,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 348,
+  "низкая выплата": 351,
   "схема уже в сделке": 12,
   "ошибка покупки": 1
  }
