@@ -1,41 +1,8 @@
 {
  "day": "2026-12-02",
  "start": 1000.0,
- "realized": -45.85000000000002,
- "open": [
-  {
-   "day": "2026-12-02",
-   "time": "2026-12-02T07:45:40.000423+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "EURUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.785,
-   "need_pct": 0.7,
-   "contract_id": 22524899559,
-   "buy_price": 20.0,
-   "payout": 35.7,
-   "start_time": 1796197577,
-   "longcode": "Win payout if EUR/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-02",
-   "time": "2026-12-02T07:45:40.000423+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "EURGBP",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.7855,
-   "need_pct": 0.7,
-   "contract_id": 22524901899,
-   "buy_price": 20.0,
-   "payout": 35.71,
-   "start_time": 1796197578,
-   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": -50.14000000000002,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-02",
@@ -529,6 +496,44 @@
    "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-02",
+   "time": "2026-12-02T07:45:40.000423+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "EURUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7,
+   "contract_id": 22524899559,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796197577,
+   "longcode": "Win payout if EUR/USD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-02",
+   "time": "2026-12-02T07:45:40.000423+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7855,
+   "need_pct": 0.7,
+   "contract_id": 22524901899,
+   "buy_price": 20.0,
+   "payout": 35.71,
+   "start_time": 1796197578,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": 15.71,
+   "status": "won",
    "exit_spot": null
   }
  ],
