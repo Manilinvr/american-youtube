@@ -1,24 +1,8 @@
 {
  "day": "2026-12-02",
  "start": 1000.0,
- "realized": -1.550000000000022,
+ "realized": -21.550000000000022,
  "open": [
-  {
-   "day": "2026-12-02",
-   "time": "2026-12-02T07:15:40.000415+00:00",
-   "scheme": "asian_sweep_reversal [15m→60м]",
-   "pair": "USDJPY",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7075,
-   "contract_id": 22522618239,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1796195766,
-   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-02",
    "time": "2026-12-02T07:30:40.000433+00:00",
@@ -517,6 +501,25 @@
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 15 minutes after contract start time.",
    "profit": 17.5,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-02",
+   "time": "2026-12-02T07:15:40.000415+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7075,
+   "contract_id": 22522618239,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796195766,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
