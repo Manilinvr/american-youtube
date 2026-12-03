@@ -1,40 +1,8 @@
 {
  "day": "2026-12-03",
  "start": 1000.0,
- "realized": 0.0,
+ "realized": 31.39,
  "open": [
-  {
-   "day": "2026-12-03",
-   "time": "2026-12-03T07:00:40.000407+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "EURJPY",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.794,
-   "need_pct": 0.7,
-   "contract_id": 22629359319,
-   "buy_price": 20.0,
-   "payout": 35.88,
-   "start_time": 1796281286,
-   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-03",
-   "time": "2026-12-03T07:00:40.000407+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "GBPJPY",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7755,
-   "need_pct": 0.7,
-   "contract_id": 22629360379,
-   "buy_price": 20.0,
-   "payout": 35.51,
-   "start_time": 1796281288,
-   "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 15 minutes after contract start time."
-  },
   {
    "day": "2026-12-03",
    "time": "2026-12-03T07:00:40.000407+00:00",
@@ -164,11 +132,50 @@
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 15 minutes after contract start time."
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T07:00:40.000407+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.794,
+   "need_pct": 0.7,
+   "contract_id": 22629359319,
+   "buy_price": 20.0,
+   "payout": 35.88,
+   "start_time": 1796281286,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 15.88,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T07:00:40.000407+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPJPY",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7755,
+   "need_pct": 0.7,
+   "contract_id": 22629360379,
+   "buy_price": 20.0,
+   "payout": 35.51,
+   "start_time": 1796281288,
+   "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 15.51,
+   "status": "won",
+   "exit_spot": null
+  }
+ ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 32,
+  "низкая выплата": 80,
   "схема уже в сделке": 4
  }
 }
