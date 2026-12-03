@@ -98,6 +98,54 @@
    "payout": 36.38,
    "start_time": 1796292106,
    "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T10:15:40.000498+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7315,
+   "need_pct": 0.7,
+   "contract_id": 22643380839,
+   "buy_price": 20.0,
+   "payout": 34.63,
+   "start_time": 1796292978,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T10:15:40.000498+00:00",
+   "scheme": "bb_fade_range [15m→30м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7301,
+   "contract_id": 22643381179,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796292979,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T10:15:40.000498+00:00",
+   "scheme": "bb_fade_range [15m→60м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7343,
+   "contract_id": 22643381759,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796292979,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -314,7 +362,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 164,
+  "низкая выплата": 192,
   "схема уже в сделке": 5
  }
 }
