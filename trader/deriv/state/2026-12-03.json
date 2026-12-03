@@ -1,25 +1,8 @@
 {
  "day": "2026-12-03",
  "start": 1000.0,
- "realized": 216.16000000000005,
- "open": [
-  {
-   "day": "2026-12-03",
-   "time": "2026-12-03T14:45:40.000433+00:00",
-   "scheme": "ny_orb [15m→60м]",
-   "pair": "USDJPY",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.7865,
-   "need_pct": 0.7,
-   "contract_id": 22665964599,
-   "buy_price": 20.0,
-   "payout": 35.73,
-   "start_time": 1796309186,
-   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 231.89000000000004,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-03",
@@ -1329,6 +1312,25 @@
    "start_time": 1796309186,
    "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 30 minutes after contract start time.",
    "profit": 15.72,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T14:45:40.000433+00:00",
+   "scheme": "ny_orb [15m→60м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7,
+   "contract_id": 22665964599,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1796309186,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 15.73,
    "status": "won",
    "exit_spot": null
   }
