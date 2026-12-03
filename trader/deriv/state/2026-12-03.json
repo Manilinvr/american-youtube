@@ -1,25 +1,8 @@
 {
  "day": "2026-12-03",
  "start": 1000.0,
- "realized": 246.90999999999997,
- "open": [
-  {
-   "day": "2026-12-03",
-   "time": "2026-12-03T11:15:40.000404+00:00",
-   "scheme": "brooks_h2 [15m→60м]",
-   "pair": "EURJPY",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.8057,
-   "contract_id": 22648349479,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1796296579,
-   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 263.26,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-03",
@@ -854,6 +837,25 @@
    "start_time": 1796298378,
    "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 15 minutes after contract start time.",
    "profit": 17.17,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T11:15:40.000404+00:00",
+   "scheme": "brooks_h2 [15m→60м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 22648349479,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796296579,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": 16.35,
    "status": "won",
    "exit_spot": null
   }
