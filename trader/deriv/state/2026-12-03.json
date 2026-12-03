@@ -1,24 +1,8 @@
 {
  "day": "2026-12-03",
  "start": 1000.0,
- "realized": 231.89000000000004,
+ "realized": 247.96000000000004,
  "open": [
-  {
-   "day": "2026-12-03",
-   "time": "2026-12-03T17:00:40.000435+00:00",
-   "scheme": "bb_fade_range [15m→15м]",
-   "pair": "USDCAD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8035,
-   "need_pct": 0.7,
-   "contract_id": 22677382359,
-   "buy_price": 20.0,
-   "payout": 36.07,
-   "start_time": 1796317282,
-   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time."
-  },
   {
    "day": "2026-12-03",
    "time": "2026-12-03T17:00:40.000435+00:00",
@@ -1444,6 +1428,25 @@
    "start_time": 1796309186,
    "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": 15.73,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-03",
+   "time": "2026-12-03T17:00:40.000435+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8035,
+   "need_pct": 0.7,
+   "contract_id": 22677382359,
+   "buy_price": 20.0,
+   "payout": 36.07,
+   "start_time": 1796317282,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 16.07,
    "status": "won",
    "exit_spot": null
   }
