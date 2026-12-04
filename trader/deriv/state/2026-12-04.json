@@ -66,6 +66,86 @@
    "payout": 36.37,
    "start_time": 1796378487,
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:15:40.000404+00:00",
+   "scheme": "asian_sweep_reversal [15m→15м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.867,
+   "need_pct": 0.7,
+   "contract_id": 22747500279,
+   "buy_price": 20.0,
+   "payout": 37.76,
+   "start_time": 1796379366,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:15:40.000404+00:00",
+   "scheme": "asian_sweep_reversal [15m→30м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 22747502519,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796379367,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:15:40.000404+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.7075,
+   "contract_id": 22747502879,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796379368,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:15:40.000404+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8515,
+   "need_pct": 0.7978,
+   "contract_id": 22747520139,
+   "buy_price": 20.0,
+   "payout": 37.03,
+   "start_time": 1796379381,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:15:40.000404+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7409,
+   "contract_id": 22747521239,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796379381,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -586,7 +666,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 71,
+  "низкая выплата": 78,
   "схема уже в сделке": 6
  }
 }
