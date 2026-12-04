@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "start": 1000.0,
- "realized": 37.81000000000002,
+ "realized": 17.810000000000016,
  "open": [
   {
    "day": "2026-12-04",
@@ -18,22 +18,6 @@
    "payout": 36.35,
    "start_time": 1796392881,
    "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-04",
-   "time": "2026-12-04T14:00:40.000368+00:00",
-   "scheme": "ny_orb [15m→15м]",
-   "pair": "EURGBP",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.803,
-   "need_pct": 0.7,
-   "contract_id": 22765080459,
-   "buy_price": 20.0,
-   "payout": 35.16,
-   "start_time": 1796392884,
-   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-04",
@@ -98,6 +82,86 @@
    "payout": 35.73,
    "start_time": 1796393779,
    "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:30:40.000446+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.826,
+   "need_pct": 0.7,
+   "contract_id": 22767580239,
+   "buy_price": 20.0,
+   "payout": 36.52,
+   "start_time": 1796394676,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:30:40.000446+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7065,
+   "need_pct": 0.7,
+   "contract_id": 22767581579,
+   "buy_price": 20.0,
+   "payout": 34.13,
+   "start_time": 1796394677,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:30:40.000446+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.7,
+   "contract_id": 22767583359,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796394678,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:30:40.000446+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 22767584779,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796394679,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:30:40.000446+00:00",
+   "scheme": "overshoot_fade [15m→15м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8815,
+   "need_pct": 0.8057,
+   "contract_id": 22767588839,
+   "buy_price": 20.0,
+   "payout": 37.63,
+   "start_time": 1796394682,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [
@@ -1069,12 +1133,31 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "ny_orb [15m→15м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.803,
+   "need_pct": 0.7,
+   "contract_id": 22765080459,
+   "buy_price": 20.0,
+   "payout": 35.16,
+   "start_time": 1796392884,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 232,
-  "схема уже в сделке": 6
+  "низкая выплата": 240,
+  "схема уже в сделке": 8
  }
 }
