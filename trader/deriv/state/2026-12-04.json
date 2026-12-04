@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "start": 1000.0,
- "realized": 17.810000000000016,
+ "realized": 15.500000000000018,
  "open": [
   {
    "day": "2026-12-04",
@@ -22,22 +22,6 @@
   {
    "day": "2026-12-04",
    "time": "2026-12-04T14:00:40.000368+00:00",
-   "scheme": "ny_orb [15m→30м]",
-   "pair": "EURGBP",
-   "side": "CALL",
-   "expiry_min": 30,
-   "stake": 20.0,
-   "payout_pct": 0.8185,
-   "need_pct": 0.7,
-   "contract_id": 22765081699,
-   "buy_price": 20.0,
-   "payout": 36.37,
-   "start_time": 1796392886,
-   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 30 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-04",
-   "time": "2026-12-04T14:00:40.000368+00:00",
    "scheme": "ny_orb [15m→60м]",
    "pair": "EURGBP",
    "side": "CALL",
@@ -50,22 +34,6 @@
    "payout": 36.37,
    "start_time": 1796392887,
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-04",
-   "time": "2026-12-04T14:15:40.000394+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "USDCAD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.788,
-   "need_pct": 0.7,
-   "contract_id": 22766328099,
-   "buy_price": 20.0,
-   "payout": 37.69,
-   "start_time": 1796393778,
-   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-04",
@@ -162,6 +130,22 @@
    "payout": 37.63,
    "start_time": 1796394682,
    "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:45:40.000445+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.7409,
+   "contract_id": 22768828359,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796395579,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -1152,12 +1136,50 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "ny_orb [15m→30м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 22765081699,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796392886,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 30 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:15:40.000394+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.788,
+   "need_pct": 0.7,
+   "contract_id": 22766328099,
+   "buy_price": 20.0,
+   "payout": 37.69,
+   "start_time": 1796393778,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 17.69,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 240,
-  "схема уже в сделке": 8
+  "низкая выплата": 243,
+  "схема уже в сделке": 10
  }
 }
