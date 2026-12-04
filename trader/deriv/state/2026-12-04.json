@@ -258,13 +258,45 @@
    "payout": 37.46,
    "start_time": 1796368589,
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T07:30:40.000394+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8165,
+   "need_pct": 0.7,
+   "contract_id": 22735513719,
+   "buy_price": 20.0,
+   "payout": 36.33,
+   "start_time": 1796369480,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T07:30:40.000394+00:00",
+   "scheme": "london_breakout [15m→15м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8335,
+   "need_pct": 0.7,
+   "contract_id": 22735517879,
+   "buy_price": 20.0,
+   "payout": 36.76,
+   "start_time": 1796369483,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 44,
-  "схема уже в сделке": 2
+  "низкая выплата": 58,
+  "схема уже в сделке": 6
  }
 }
