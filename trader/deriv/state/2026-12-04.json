@@ -2,7 +2,72 @@
  "day": "2026-12-04",
  "start": 1000.0,
  "realized": 80.85000000000002,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:00:40.000400+00:00",
+   "scheme": "asian_sweep_reversal [1h→60м]",
+   "pair": "EURUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 22746317659,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796378466,
+   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:00:40.000400+00:00",
+   "scheme": "bb_fade_range [1h→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.8057,
+   "contract_id": 22746331919,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796378477,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:00:40.000400+00:00",
+   "scheme": "rsi2_v06 [1h→60м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 22746342059,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796378484,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T10:00:40.000400+00:00",
+   "scheme": "williams_vol_breakout [1h→60м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.8057,
+   "contract_id": 22746345399,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796378487,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-04",
@@ -521,7 +586,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 64,
+  "низкая выплата": 71,
   "схема уже в сделке": 6
  }
 }
