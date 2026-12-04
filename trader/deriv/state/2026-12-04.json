@@ -1,7 +1,7 @@
 {
  "day": "2026-12-04",
  "start": 1000.0,
- "realized": -74.13999999999999,
+ "realized": -56.77999999999999,
  "open": [
   {
    "day": "2026-12-04",
@@ -98,22 +98,6 @@
    "payout": 36.38,
    "start_time": 1796397383,
    "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-04",
-   "time": "2026-12-04T15:30:40.000396+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "EURGBP",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8585,
-   "need_pct": 0.7,
-   "contract_id": 22772589639,
-   "buy_price": 20.0,
-   "payout": 37.36,
-   "start_time": 1796398283,
-   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [
@@ -1330,6 +1314,25 @@
    "start_time": 1796394679,
    "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": 16.35,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T15:30:40.000396+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8585,
+   "need_pct": 0.7,
+   "contract_id": 22772589639,
+   "buy_price": 20.0,
+   "payout": 37.36,
+   "start_time": 1796398283,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 17.36,
    "status": "won",
    "exit_spot": null
   }
