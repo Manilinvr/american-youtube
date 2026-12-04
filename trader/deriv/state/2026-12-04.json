@@ -2,7 +2,40 @@
  "day": "2026-12-04",
  "start": 1000.0,
  "realized": -31.29999999999998,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T17:00:40.000469+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7978,
+   "contract_id": 22779883199,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796403682,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T17:00:40.000469+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7409,
+   "contract_id": 22779884079,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796403683,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 30 minutes after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-04",
@@ -1357,7 +1390,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 258,
+  "низкая выплата": 272,
   "схема уже в сделке": 11
  }
 }
