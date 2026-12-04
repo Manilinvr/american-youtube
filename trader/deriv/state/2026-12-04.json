@@ -1,25 +1,8 @@
 {
  "day": "2026-12-04",
  "start": 1000.0,
- "realized": -47.67999999999998,
- "open": [
-  {
-   "day": "2026-12-04",
-   "time": "2026-12-04T15:15:40.000396+00:00",
-   "scheme": "brooks_h2 [15m→60м]",
-   "pair": "GBPUSD",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.819,
-   "need_pct": 0.8057,
-   "contract_id": 22771306839,
-   "buy_price": 20.0,
-   "payout": 36.38,
-   "start_time": 1796397383,
-   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": -31.29999999999998,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-04",
@@ -1347,6 +1330,25 @@
    "payout": 36.38,
    "start_time": 1796396487,
    "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 16.38,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T15:15:40.000396+00:00",
+   "scheme": "brooks_h2 [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 22771306839,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796397383,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": 16.38,
    "status": "won",
    "exit_spot": null
