@@ -2,7 +2,72 @@
  "day": "2026-12-04",
  "start": 1000.0,
  "realized": 37.81000000000002,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "fvg_retrace [1h→60м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 22765075999,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796392881,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "ny_orb [15m→15м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.803,
+   "need_pct": 0.7,
+   "contract_id": 22765080459,
+   "buy_price": 20.0,
+   "payout": 35.16,
+   "start_time": 1796392884,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "ny_orb [15m→30м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 22765081699,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796392886,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-04",
+   "time": "2026-12-04T14:00:40.000368+00:00",
+   "scheme": "ny_orb [15m→60м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 22765084399,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796392887,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-04",
@@ -977,7 +1042,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 217,
+  "низкая выплата": 227,
   "схема уже в сделке": 6
  }
 }
