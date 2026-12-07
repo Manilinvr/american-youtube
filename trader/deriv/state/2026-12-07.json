@@ -2,7 +2,56 @@
  "day": "2026-12-07",
  "start": 1000.0,
  "realized": -302.1,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-07",
+   "time": "2026-12-07T14:00:40.000392+00:00",
+   "scheme": "bb_fade_range [1h→60м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 23064332739,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796652079,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-07",
+   "time": "2026-12-07T14:00:40.000392+00:00",
+   "scheme": "bb_reentry_fade [1h→60м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 23064336439,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796652081,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-07",
+   "time": "2026-12-07T14:00:40.000392+00:00",
+   "scheme": "nr7_inside_breakout [1h→60м]",
+   "pair": "EURJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 23064341779,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796652086,
+   "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-07",
@@ -1433,7 +1482,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 202,
+  "низкая выплата": 206,
   "схема уже в сделке": 17
  }
 }
