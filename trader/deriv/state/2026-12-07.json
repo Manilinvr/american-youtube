@@ -1,25 +1,8 @@
 {
  "day": "2026-12-07",
  "start": 1000.0,
- "realized": -179.24000000000004,
- "open": [
-  {
-   "day": "2026-12-07",
-   "time": "2026-12-07T07:45:40.000467+00:00",
-   "scheme": "bb_fade_range [15m→60м]",
-   "pair": "AUDUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.785,
-   "need_pct": 0.7343,
-   "contract_id": 23035168559,
-   "buy_price": 20.0,
-   "payout": 35.7,
-   "start_time": 1796629574,
-   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": -199.24000000000004,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-07",
@@ -530,6 +513,25 @@
    "payout": 35.7,
    "start_time": 1796629573,
    "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 30 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-07",
+   "time": "2026-12-07T07:45:40.000467+00:00",
+   "scheme": "bb_fade_range [15m→60м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7343,
+   "contract_id": 23035168559,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1796629574,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
