@@ -1,24 +1,8 @@
 {
  "day": "2026-12-08",
  "start": 1000.0,
- "realized": 39.049999999999926,
+ "realized": 19.049999999999926,
  "open": [
-  {
-   "day": "2026-12-08",
-   "time": "2026-12-08T15:30:40.000483+00:00",
-   "scheme": "williams_vol_breakout [15m→60м]",
-   "pair": "USDJPY",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8185,
-   "need_pct": 0.8057,
-   "contract_id": 23181187559,
-   "buy_price": 20.0,
-   "payout": 36.37,
-   "start_time": 1796743892,
-   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-08",
    "time": "2026-12-08T15:45:40.000441+00:00",
@@ -2408,6 +2392,25 @@
    "payout": 36.36,
    "start_time": 1796744791,
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 30 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T15:30:40.000483+00:00",
+   "scheme": "williams_vol_breakout [15m→60м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.8057,
+   "contract_id": 23181187559,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796743892,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
