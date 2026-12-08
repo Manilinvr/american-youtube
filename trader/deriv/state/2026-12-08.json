@@ -1,23 +1,87 @@
 {
  "day": "2026-12-08",
  "start": 1000.0,
- "realized": 19.049999999999926,
+ "realized": -0.9500000000000739,
  "open": [
   {
    "day": "2026-12-08",
-   "time": "2026-12-08T15:45:40.000441+00:00",
-   "scheme": "bb_fade_range [15m→60м]",
-   "pair": "GBPJPY",
+   "time": "2026-12-08T17:00:40.000439+00:00",
+   "scheme": "bb_fade_range [1h→60м]",
+   "pair": "GBPUSD",
    "side": "PUT",
    "expiry_min": 60,
    "stake": 20.0,
    "payout_pct": 0.8175,
-   "need_pct": 0.7343,
-   "contract_id": 23182468719,
+   "need_pct": 0.8057,
+   "contract_id": 23188784739,
    "buy_price": 20.0,
    "payout": 36.35,
-   "start_time": 1796744782,
-   "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 1 hour after contract start time."
+   "start_time": 1796749281,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:00:40.000439+00:00",
+   "scheme": "bb_fade_range [1h→60м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 23188785279,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796749281,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:00:40.000439+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7978,
+   "contract_id": 23188791999,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796749283,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:00:40.000439+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.7855,
+   "need_pct": 0.7409,
+   "contract_id": 23188793259,
+   "buy_price": 20.0,
+   "payout": 35.71,
+   "start_time": 1796749285,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:00:40.000439+00:00",
+   "scheme": "rsi2_v06 [1h→60м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 23188801019,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796749290,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -2414,12 +2478,31 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T15:45:40.000441+00:00",
+   "scheme": "bb_fade_range [15m→60м]",
+   "pair": "GBPJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7343,
+   "contract_id": 23182468719,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796744782,
+   "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 273,
+  "низкая выплата": 284,
   "схема уже в сделке": 18
  }
 }
