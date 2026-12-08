@@ -82,6 +82,54 @@
    "payout": 36.35,
    "start_time": 1796749290,
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:15:40.000449+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7125,
+   "need_pct": 0.7,
+   "contract_id": 23190108579,
+   "buy_price": 20.0,
+   "payout": 34.6,
+   "start_time": 1796750186,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:15:40.000449+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 23190109719,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796750187,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-08",
+   "time": "2026-12-08T17:15:40.000449+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.786,
+   "need_pct": 0.7409,
+   "contract_id": 23190112079,
+   "buy_price": 20.0,
+   "payout": 35.72,
+   "start_time": 1796750189,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -2502,7 +2550,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 284,
+  "низкая выплата": 292,
   "схема уже в сделке": 18
  }
 }
