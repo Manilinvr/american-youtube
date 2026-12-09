@@ -1,41 +1,8 @@
 {
  "day": "2026-12-09",
  "start": 1000.0,
- "realized": 251.73000000000002,
- "open": [
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T11:45:40.000484+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "EURJPY",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.7865,
-   "need_pct": 0.7,
-   "contract_id": 23271325719,
-   "buy_price": 20.0,
-   "payout": 35.73,
-   "start_time": 1796816788,
-   "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T11:45:40.000484+00:00",
-   "scheme": "macd_ema200 [15m→60м]",
-   "pair": "NZDUSD",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8195,
-   "need_pct": 0.7914,
-   "contract_id": 23271329879,
-   "buy_price": 20.0,
-   "payout": 36.39,
-   "start_time": 1796816792,
-   "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 283.85,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-09",
@@ -1516,6 +1483,44 @@
    "start_time": 1796816790,
    "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 30 minutes after contract start time.",
    "profit": 16.38,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T11:45:40.000484+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "EURJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7,
+   "contract_id": 23271325719,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1796816788,
+   "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 15.73,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T11:45:40.000484+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "NZDUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8195,
+   "need_pct": 0.7914,
+   "contract_id": 23271329879,
+   "buy_price": 20.0,
+   "payout": 36.39,
+   "start_time": 1796816792,
+   "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 16.39,
    "status": "won",
    "exit_spot": null
   }
