@@ -1,7 +1,7 @@
 {
  "day": "2026-12-09",
  "start": 1000.0,
- "realized": 117.36000000000007,
+ "realized": 111.60000000000007,
  "open": [
   {
    "day": "2026-12-09",
@@ -34,38 +34,6 @@
    "payout": 36.39,
    "start_time": 1796835675,
    "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T17:00:40.000439+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "GBPUSD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7015,
-   "need_pct": 0.7,
-   "contract_id": 23299396319,
-   "buy_price": 20.0,
-   "payout": 34.03,
-   "start_time": 1796835678,
-   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T17:00:40.000439+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "NZDUSD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7035,
-   "need_pct": 0.7,
-   "contract_id": 23299396619,
-   "buy_price": 20.0,
-   "payout": 34.24,
-   "start_time": 1796835678,
-   "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-09",
@@ -2308,13 +2276,52 @@
    "profit": 16.37,
    "status": "won",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:00:40.000439+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7015,
+   "need_pct": 0.7,
+   "contract_id": 23299396319,
+   "buy_price": 20.0,
+   "payout": 34.03,
+   "start_time": 1796835678,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:00:40.000439+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "NZDUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7035,
+   "need_pct": 0.7,
+   "contract_id": 23299396619,
+   "buy_price": 20.0,
+   "payout": 34.24,
+   "start_time": 1796835678,
+   "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 14.24,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 296,
-  "схема уже в сделке": 19,
-  "ошибка покупки": 1
+  "низкая выплата": 309,
+  "схема уже в сделке": 21,
+  "ошибка покупки": 1,
+  "новости": 6
  }
 }
