@@ -1,7 +1,7 @@
 {
  "day": "2026-12-09",
  "start": 1000.0,
- "realized": 111.60000000000007,
+ "realized": 108.83000000000007,
  "open": [
   {
    "day": "2026-12-09",
@@ -86,38 +86,6 @@
   {
    "day": "2026-12-09",
    "time": "2026-12-09T17:15:40.000490+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "EURJPY",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8765,
-   "need_pct": 0.7,
-   "contract_id": 23300827559,
-   "buy_price": 20.0,
-   "payout": 37.29,
-   "start_time": 1796836579,
-   "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T17:15:40.000490+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "GBPJPY",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.85,
-   "need_pct": 0.7,
-   "contract_id": 23300829199,
-   "buy_price": 20.0,
-   "payout": 37.23,
-   "start_time": 1796836581,
-   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-09",
-   "time": "2026-12-09T17:15:40.000490+00:00",
    "scheme": "elder_triple_screen [15m→60м]",
    "pair": "EURJPY",
    "side": "CALL",
@@ -146,6 +114,54 @@
    "payout": 36.38,
    "start_time": 1796836584,
    "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:45:40.000479+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8655,
+   "need_pct": 0.7,
+   "contract_id": 23303674479,
+   "buy_price": 20.0,
+   "payout": 37.67,
+   "start_time": 1796838377,
+   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:45:40.000479+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.894,
+   "need_pct": 0.7,
+   "contract_id": 23303675659,
+   "buy_price": 20.0,
+   "payout": 38.08,
+   "start_time": 1796838378,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:45:40.000479+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "NZDUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.868,
+   "need_pct": 0.7,
+   "contract_id": 23303678459,
+   "buy_price": 20.0,
+   "payout": 37.81,
+   "start_time": 1796838380,
+   "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [
@@ -2314,14 +2330,52 @@
    "profit": 14.24,
    "status": "won",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:15:40.000490+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8765,
+   "need_pct": 0.7,
+   "contract_id": 23300827559,
+   "buy_price": 20.0,
+   "payout": 37.29,
+   "start_time": 1796836579,
+   "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-09",
+   "time": "2026-12-09T17:15:40.000490+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.85,
+   "need_pct": 0.7,
+   "contract_id": 23300829199,
+   "buy_price": 20.0,
+   "payout": 37.23,
+   "start_time": 1796836581,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 17.23,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 309,
+  "низкая выплата": 314,
   "схема уже в сделке": 21,
   "ошибка покупки": 1,
-  "новости": 6
+  "новости": 13
  }
 }
