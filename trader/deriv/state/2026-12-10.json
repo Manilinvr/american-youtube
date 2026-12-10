@@ -1,7 +1,7 @@
 {
  "day": "2026-12-10",
  "start": 1000.0,
- "realized": -561.91,
+ "realized": -601.91,
  "open": [
   {
    "day": "2026-12-10",
@@ -114,38 +114,6 @@
    "payout": 36.38,
    "start_time": 1796911294,
    "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-10",
-   "time": "2026-12-10T14:30:40.000392+00:00",
-   "scheme": "bb_fade_range [15m→15м]",
-   "pair": "EURUSD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7605,
-   "need_pct": 0.7,
-   "contract_id": 23396915659,
-   "buy_price": 20.0,
-   "payout": 35.39,
-   "start_time": 1796913080,
-   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-10",
-   "time": "2026-12-10T14:30:40.000392+00:00",
-   "scheme": "bb_fade_range [15m→15м]",
-   "pair": "GBPUSD",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.734,
-   "need_pct": 0.7,
-   "contract_id": 23396916579,
-   "buy_price": 20.0,
-   "payout": 34.92,
-   "start_time": 1796913081,
-   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-10",
@@ -1343,13 +1311,51 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T14:30:40.000392+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "EURUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7605,
+   "need_pct": 0.7,
+   "contract_id": 23396915659,
+   "buy_price": 20.0,
+   "payout": 35.39,
+   "start_time": 1796913080,
+   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T14:30:40.000392+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.734,
+   "need_pct": 0.7,
+   "contract_id": 23396916579,
+   "buy_price": 20.0,
+   "payout": 34.92,
+   "start_time": 1796913081,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 279,
-  "схема уже в сделке": 38,
-  "лимит риска": 47
+  "низкая выплата": 312,
+  "схема уже в сделке": 45,
+  "лимит риска": 56
  }
 }
