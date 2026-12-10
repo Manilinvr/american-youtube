@@ -1,41 +1,8 @@
 {
  "day": "2026-12-10",
  "start": 1000.0,
- "realized": -460.54999999999995,
- "open": [
-  {
-   "day": "2026-12-10",
-   "time": "2026-12-10T11:00:40.000411+00:00",
-   "scheme": "fvg_retrace [1h→60м]",
-   "pair": "EURGBP",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.818,
-   "need_pct": 0.8057,
-   "contract_id": 23379081259,
-   "buy_price": 20.0,
-   "payout": 36.36,
-   "start_time": 1796900483,
-   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-10",
-   "time": "2026-12-10T11:45:40.000404+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "AUDUSD",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8395,
-   "need_pct": 0.7,
-   "contract_id": 23382897519,
-   "buy_price": 20.0,
-   "payout": 36.79,
-   "start_time": 1796903177,
-   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time."
-  }
- ],
+ "realized": -463.75999999999993,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-10",
@@ -813,6 +780,44 @@
    "start_time": 1796899583,
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": 16.35,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T11:00:40.000411+00:00",
+   "scheme": "fvg_retrace [1h→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.8057,
+   "contract_id": 23379081259,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796900483,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T11:45:40.000404+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8395,
+   "need_pct": 0.7,
+   "contract_id": 23382897519,
+   "buy_price": 20.0,
+   "payout": 36.79,
+   "start_time": 1796903177,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 16.79,
    "status": "won",
    "exit_spot": null
   }
