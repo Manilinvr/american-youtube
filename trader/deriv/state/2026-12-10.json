@@ -6,5 +6,7 @@
  "closed": [],
  "virtual": [],
  "stopped": null,
- "skips": {}
+ "skips": {
+  "низкая выплата": 13
+ }
 }
