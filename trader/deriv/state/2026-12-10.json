@@ -66,6 +66,22 @@
    "payout": 36.36,
    "start_time": 1796900483,
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T11:45:40.000404+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8395,
+   "need_pct": 0.7,
+   "contract_id": 23382897519,
+   "buy_price": 20.0,
+   "payout": 36.79,
+   "start_time": 1796903177,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [
@@ -795,7 +811,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 201,
-  "схема уже в сделке": 4
+  "низкая выплата": 209,
+  "схема уже в сделке": 5
  }
 }
