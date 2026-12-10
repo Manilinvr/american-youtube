@@ -18,6 +18,22 @@
    "payout": 36.38,
    "start_time": 1796896888,
    "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-10",
+   "time": "2026-12-10T10:30:40.000367+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "GBPJPY",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7409,
+   "contract_id": 23376661979,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1796898678,
+   "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -652,7 +668,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 149,
+  "низкая выплата": 159,
   "схема уже в сделке": 4
  }
 }
