@@ -1,25 +1,8 @@
 {
  "day": "2026-12-11",
  "start": 1000.0,
- "realized": -181.62,
- "open": [
-  {
-   "day": "2026-12-11",
-   "time": "2026-12-11T07:30:40.000415+00:00",
-   "scheme": "asian_sweep_reversal [15m→60м]",
-   "pair": "EURGBP",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.754,
-   "need_pct": 0.7075,
-   "contract_id": 23470278019,
-   "buy_price": 20.0,
-   "payout": 35.08,
-   "start_time": 1796974275,
-   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": -201.62,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-11",
@@ -437,6 +420,25 @@
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": 15.1,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T07:30:40.000415+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.754,
+   "need_pct": 0.7075,
+   "contract_id": 23470278019,
+   "buy_price": 20.0,
+   "payout": 35.08,
+   "start_time": 1796974275,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
