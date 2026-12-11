@@ -18,6 +18,22 @@
    "payout": 36.35,
    "start_time": 1796987787,
    "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T11:45:40.000387+00:00",
+   "scheme": "brooks_h2 [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 23490703979,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1796989582,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -728,7 +744,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 291,
+  "низкая выплата": 293,
   "схема уже в сделке": 9
  }
 }
