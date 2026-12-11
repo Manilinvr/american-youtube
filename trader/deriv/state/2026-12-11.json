@@ -1,24 +1,8 @@
 {
  "day": "2026-12-11",
  "start": 1000.0,
- "realized": -191.3,
+ "realized": -211.3,
  "open": [
-  {
-   "day": "2026-12-11",
-   "time": "2026-12-11T11:15:40.000369+00:00",
-   "scheme": "macd_ema200 [15m→60м]",
-   "pair": "GBPUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7914,
-   "contract_id": 23487951599,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1796987787,
-   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-11",
    "time": "2026-12-11T11:45:40.000387+00:00",
@@ -738,6 +722,25 @@
    "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": 16.35,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T11:15:40.000369+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7914,
+   "contract_id": 23487951599,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796987787,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
