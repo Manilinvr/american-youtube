@@ -130,6 +130,54 @@
    "payout": 36.37,
    "start_time": 1796997707,
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T14:15:40.000371+00:00",
+   "scheme": "ny_orb [15m→15м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.868,
+   "need_pct": 0.7,
+   "contract_id": 23504442799,
+   "buy_price": 20.0,
+   "payout": 37.36,
+   "start_time": 1796998594,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T14:15:40.000371+00:00",
+   "scheme": "ny_orb [15m→30м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7,
+   "contract_id": 23504443879,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1796998595,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-11",
+   "time": "2026-12-11T14:15:40.000371+00:00",
+   "scheme": "ny_orb [15m→60м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 23504445359,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1796998596,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -878,7 +926,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 320,
-  "схема уже в сделке": 9
+  "низкая выплата": 333,
+  "схема уже в сделке": 12
  }
 }
