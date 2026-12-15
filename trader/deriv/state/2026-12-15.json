@@ -66,6 +66,22 @@
    "payout": 36.38,
    "start_time": 1797354088,
    "longcode": "Win payout if EUR/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-15",
+   "time": "2026-12-15T17:30:40.000436+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7914,
+   "contract_id": 23959357639,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1797355884,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1251,7 +1267,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 292,
+  "низкая выплата": 307,
   "схема уже в сделке": 11
  }
 }
