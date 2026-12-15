@@ -34,6 +34,38 @@
    "payout": 35.7,
    "start_time": 1797328878,
    "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-15",
+   "time": "2026-12-15T10:15:40.000377+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.707,
+   "need_pct": 0.7,
+   "contract_id": 23917555399,
+   "buy_price": 20.0,
+   "payout": 34.14,
+   "start_time": 1797329774,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-15",
+   "time": "2026-12-15T10:15:40.000377+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.7914,
+   "contract_id": 23917562339,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1797329780,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -155,6 +187,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 53
+  "низкая выплата": 70,
+  "схема уже в сделке": 2
  }
 }
