@@ -1,41 +1,8 @@
 {
  "day": "2026-12-16",
  "start": 1000.0,
- "realized": -181.24000000000004,
- "open": [
-  {
-   "day": "2026-12-16",
-   "time": "2026-12-16T15:30:40.000403+00:00",
-   "scheme": "ny_orb [15m→60м]",
-   "pair": "EURGBP",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7,
-   "contract_id": 24066055859,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1797435097,
-   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-16",
-   "time": "2026-12-16T15:30:40.000403+00:00",
-   "scheme": "stretch_session_fade [15m→60м]",
-   "pair": "EURUSD",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.819,
-   "need_pct": 0.8057,
-   "contract_id": 24066062439,
-   "buy_price": 20.0,
-   "payout": 36.38,
-   "start_time": 1797435101,
-   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": -221.24000000000004,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-16",
@@ -2106,6 +2073,44 @@
    "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": 16.37,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T15:30:40.000403+00:00",
+   "scheme": "ny_orb [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 24066055859,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797435097,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T15:30:40.000403+00:00",
+   "scheme": "stretch_session_fade [15m→60м]",
+   "pair": "EURUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 24066062439,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1797435101,
+   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
