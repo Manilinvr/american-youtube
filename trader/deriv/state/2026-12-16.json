@@ -1,24 +1,8 @@
 {
  "day": "2026-12-16",
  "start": 1000.0,
- "realized": 40.43999999999998,
+ "realized": 20.439999999999984,
  "open": [
-  {
-   "day": "2026-12-16",
-   "time": "2026-12-16T14:00:40.000377+00:00",
-   "scheme": "ny_orb [15m→15м]",
-   "pair": "USDCHF",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8185,
-   "need_pct": 0.7,
-   "contract_id": 24056211259,
-   "buy_price": 20.0,
-   "payout": 36.37,
-   "start_time": 1797429691,
-   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 15 minutes after contract start time."
-  },
   {
    "day": "2026-12-16",
    "time": "2026-12-16T14:00:40.000377+00:00",
@@ -354,6 +338,54 @@
    "payout": 36.34,
    "start_time": 1797430613,
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T14:30:40.000374+00:00",
+   "scheme": "bb_fade_range [15m→15м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.735,
+   "need_pct": 0.7,
+   "contract_id": 24059467919,
+   "buy_price": 20.0,
+   "payout": 34.73,
+   "start_time": 1797431492,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T14:30:40.000374+00:00",
+   "scheme": "bb_fade_range [15m→30м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.786,
+   "need_pct": 0.7301,
+   "contract_id": 24059470259,
+   "buy_price": 20.0,
+   "payout": 35.72,
+   "start_time": 1797431493,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T14:30:40.000374+00:00",
+   "scheme": "bb_fade_range [15m→60м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7343,
+   "contract_id": 24059470839,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1797431493,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1496,12 +1528,31 @@
    "profit": 16.23,
    "status": "won",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T14:00:40.000377+00:00",
+   "scheme": "ny_orb [15m→15м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 24056211259,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1797429691,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 207,
+  "низкая выплата": 246,
   "схема уже в сделке": 7
  }
 }
