@@ -2,7 +2,24 @@
  "day": "2026-12-16",
  "start": 1000.0,
  "realized": -221.24000000000004,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T17:00:40.000529+00:00",
+   "scheme": "brooks_h2 [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 24076000159,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797440480,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-16",
@@ -2117,7 +2134,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 308,
+  "низкая выплата": 316,
   "схема уже в сделке": 8
  }
 }
