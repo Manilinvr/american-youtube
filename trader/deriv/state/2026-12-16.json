@@ -1,24 +1,8 @@
 {
  "day": "2026-12-16",
  "start": 1000.0,
- "realized": -62.210000000000036,
+ "realized": -45.84000000000003,
  "open": [
-  {
-   "day": "2026-12-16",
-   "time": "2026-12-16T10:15:40.000395+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "USDJPY",
-   "side": "CALL",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8185,
-   "need_pct": 0.7,
-   "contract_id": 24034958119,
-   "buy_price": 20.0,
-   "payout": 36.37,
-   "start_time": 1797416187,
-   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-16",
    "time": "2026-12-16T10:30:40.000412+00:00",
@@ -1083,12 +1067,31 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-16",
+   "time": "2026-12-16T10:15:40.000395+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 24034958119,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1797416187,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 16.37,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 170,
+  "низкая выплата": 175,
   "схема уже в сделке": 6
  }
 }
