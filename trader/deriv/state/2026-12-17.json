@@ -1,25 +1,8 @@
 {
  "day": "2026-12-17",
  "start": 1000.0,
- "realized": 153.78999999999996,
- "open": [
-  {
-   "day": "2026-12-17",
-   "time": "2026-12-17T11:15:40.000413+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "NZDUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7,
-   "contract_id": 24154592419,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1797506179,
-   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 170.13999999999996,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-17",
@@ -969,6 +952,25 @@
    "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T11:15:40.000413+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 24154592419,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797506179,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": 16.35,
+   "status": "won",
    "exit_spot": null
   }
  ],
