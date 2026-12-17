@@ -178,6 +178,70 @@
    "payout": 36.37,
    "start_time": 1797527789,
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.845,
+   "need_pct": 0.7,
+   "contract_id": 24189428279,
+   "buy_price": 20.0,
+   "payout": 36.9,
+   "start_time": 1797528685,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8675,
+   "need_pct": 0.7,
+   "contract_id": 24189430499,
+   "buy_price": 20.0,
+   "payout": 37.35,
+   "start_time": 1797528686,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 24189433659,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797528689,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.817,
+   "need_pct": 0.7,
+   "contract_id": 24189433919,
+   "buy_price": 20.0,
+   "payout": 36.34,
+   "start_time": 1797528690,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1591,7 +1655,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 296,
-  "схема уже в сделке": 9
+  "низкая выплата": 309,
+  "схема уже в сделке": 15
  }
 }
