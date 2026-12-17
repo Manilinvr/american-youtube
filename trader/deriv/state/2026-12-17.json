@@ -1,24 +1,8 @@
 {
  "day": "2026-12-17",
  "start": 1000.0,
- "realized": 206.45999999999992,
+ "realized": 186.45999999999992,
  "open": [
-  {
-   "day": "2026-12-17",
-   "time": "2026-12-17T15:00:40.000701+00:00",
-   "scheme": "fvg_retrace [15m→60м]",
-   "pair": "USDJPY",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.817,
-   "need_pct": 0.8057,
-   "contract_id": 24174381939,
-   "buy_price": 20.0,
-   "payout": 36.34,
-   "start_time": 1797519690,
-   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-17",
    "time": "2026-12-17T15:15:40.000512+00:00",
@@ -1400,6 +1384,25 @@
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 30 minutes after contract start time.",
    "profit": 16.36,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T15:00:40.000701+00:00",
+   "scheme": "fvg_retrace [15m→60м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.817,
+   "need_pct": 0.8057,
+   "contract_id": 24174381939,
+   "buy_price": 20.0,
+   "payout": 36.34,
+   "start_time": 1797519690,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
