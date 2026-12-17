@@ -162,6 +162,38 @@
    "payout": 36.34,
    "start_time": 1797516097,
    "longcode": "Win payout if GBP/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T14:15:40.000482+00:00",
+   "scheme": "brooks_h2 [15m→60м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.8057,
+   "contract_id": 24170173719,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1797516979,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T14:15:40.000482+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "NZDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.817,
+   "need_pct": 0.7914,
+   "contract_id": 24170180899,
+   "buy_price": 20.0,
+   "payout": 36.34,
+   "start_time": 1797516983,
+   "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1138,7 +1170,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 187,
+  "низкая выплата": 197,
   "схема уже в сделке": 9
  }
 }
