@@ -1,41 +1,8 @@
 {
  "day": "2026-12-17",
  "start": 1000.0,
- "realized": 363.7299999999999,
- "open": [
-  {
-   "day": "2026-12-17",
-   "time": "2026-12-17T17:30:40.000486+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "GBPUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7,
-   "contract_id": 24189433659,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1797528689,
-   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-17",
-   "time": "2026-12-17T17:30:40.000486+00:00",
-   "scheme": "elder_triple_screen [15m→60м]",
-   "pair": "EURJPY",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.817,
-   "need_pct": 0.7,
-   "contract_id": 24189433919,
-   "buy_price": 20.0,
-   "payout": 36.34,
-   "start_time": 1797528690,
-   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 323.7299999999999,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-17",
@@ -1688,6 +1655,44 @@
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time.",
    "profit": 16.37,
    "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 24189433659,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797528689,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-17",
+   "time": "2026-12-17T17:30:40.000486+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "EURJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.817,
+   "need_pct": 0.7,
+   "contract_id": 24189433919,
+   "buy_price": 20.0,
+   "payout": 36.34,
+   "start_time": 1797528690,
+   "longcode": "Win payout if EUR/JPY is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
    "exit_spot": null
   }
  ],
