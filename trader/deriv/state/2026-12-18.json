@@ -34,6 +34,38 @@
    "payout": 35.72,
    "start_time": 1797613301,
    "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-18",
+   "time": "2026-12-18T17:15:40.000421+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.894,
+   "need_pct": 0.7,
+   "contract_id": 24308286659,
+   "buy_price": 20.0,
+   "payout": 37.77,
+   "start_time": 1797614192,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-18",
+   "time": "2026-12-18T17:15:40.000421+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.7865,
+   "need_pct": 0.7,
+   "contract_id": 24308287579,
+   "buy_price": 20.0,
+   "payout": 35.73,
+   "start_time": 1797614193,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1941,7 +1973,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 456,
-  "схема уже в сделке": 24
+  "низкая выплата": 459,
+  "схема уже в сделке": 26
  }
 }
