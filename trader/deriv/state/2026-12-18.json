@@ -1,23 +1,39 @@
 {
  "day": "2026-12-18",
  "start": 1000.0,
- "realized": -176.7499999999998,
+ "realized": -160.3699999999998,
  "open": [
   {
    "day": "2026-12-18",
-   "time": "2026-12-18T15:45:40.000409+00:00",
-   "scheme": "stretch_session_fade [15m→60м]",
-   "pair": "EURUSD",
+   "time": "2026-12-18T17:00:40.000407+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDJPY",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7,
+   "contract_id": 24306707079,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1797613300,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-18",
+   "time": "2026-12-18T17:00:40.000407+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "USDJPY",
    "side": "CALL",
    "expiry_min": 60,
    "stake": 20.0,
-   "payout_pct": 0.819,
-   "need_pct": 0.8057,
-   "contract_id": 24299228799,
+   "payout_pct": 0.786,
+   "need_pct": 0.7,
+   "contract_id": 24306707519,
    "buy_price": 20.0,
-   "payout": 36.38,
-   "start_time": 1797608794,
-   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 1 hour after contract start time."
+   "payout": 35.72,
+   "start_time": 1797613301,
+   "longcode": "Win payout if USD/JPY is strictly higher than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -1901,12 +1917,31 @@
    "profit": 16.37,
    "status": "won",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-18",
+   "time": "2026-12-18T15:45:40.000409+00:00",
+   "scheme": "stretch_session_fade [15m→60м]",
+   "pair": "EURUSD",
+   "side": "CALL",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.819,
+   "need_pct": 0.8057,
+   "contract_id": 24299228799,
+   "buy_price": 20.0,
+   "payout": 36.38,
+   "start_time": 1797608794,
+   "longcode": "Win payout if EUR/USD is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": 16.38,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 432,
+  "низкая выплата": 456,
   "схема уже в сделке": 24
  }
 }
