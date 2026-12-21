@@ -397,6 +397,13 @@ def loop():
         time.sleep(max(0, nxt - now))
         try:
             st = asyncio.run(cycle())
+            # Анализ после расчёта, без токена и без обратного влияния на заявки.
+            if st and st.get("closed"):
+                try:
+                    subprocess.run([sys.executable, "-I", os.path.join(HERE, "learning.py")],
+                                   env={}, check=True, timeout=15)
+                except (OSError, subprocess.SubprocessError) as exc:
+                    log("ошибка разбора сделок", type(exc).__name__)
             git_push(f"Deriv robot: cycle {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
         except SystemExit:
             raise
