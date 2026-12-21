@@ -1,24 +1,8 @@
 {
  "day": "2026-12-21",
  "start": 1000.0,
- "realized": 49.61000000000003,
+ "realized": 29.610000000000028,
  "open": [
-  {
-   "day": "2026-12-21",
-   "time": "2026-12-21T07:30:40.000383+00:00",
-   "scheme": "asian_sweep_reversal [15m→60м]",
-   "pair": "EURGBP",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.754,
-   "need_pct": 0.7075,
-   "contract_id": 24596548099,
-   "buy_price": 20.0,
-   "payout": 35.08,
-   "start_time": 1797838270,
-   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-21",
    "time": "2026-12-21T07:45:40.000417+00:00",
@@ -527,6 +511,25 @@
    "payout": 35.72,
    "start_time": 1797839179,
    "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 30 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-21",
+   "time": "2026-12-21T07:30:40.000383+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.754,
+   "need_pct": 0.7075,
+   "contract_id": 24596548099,
+   "buy_price": 20.0,
+   "payout": 35.08,
+   "start_time": 1797838270,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
