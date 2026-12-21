@@ -1,25 +1,8 @@
 {
  "day": "2026-12-21",
  "start": 1000.0,
- "realized": 29.610000000000028,
- "open": [
-  {
-   "day": "2026-12-21",
-   "time": "2026-12-21T07:45:40.000417+00:00",
-   "scheme": "asian_sweep_reversal [15m→60м]",
-   "pair": "AUDUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.785,
-   "need_pct": 0.7075,
-   "contract_id": 24597740099,
-   "buy_price": 20.0,
-   "payout": 35.7,
-   "start_time": 1797839166,
-   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time."
-  }
- ],
+ "realized": 45.31000000000003,
+ "open": [],
  "closed": [
   {
    "day": "2026-12-21",
@@ -532,6 +515,25 @@
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-21",
+   "time": "2026-12-21T07:45:40.000417+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7075,
+   "contract_id": 24597740099,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1797839166,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 1 hour after contract start time.",
+   "profit": 15.7,
+   "status": "won",
    "exit_spot": null
   }
  ],
