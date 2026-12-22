@@ -1,24 +1,8 @@
 {
  "day": "2026-12-22",
  "start": 1000.0,
- "realized": -170.08999999999997,
+ "realized": -190.08999999999997,
  "open": [
-  {
-   "day": "2026-12-22",
-   "time": "2026-12-22T11:15:40.000461+00:00",
-   "scheme": "macd_ema200 [15m→60м]",
-   "pair": "EURUSD",
-   "side": "PUT",
-   "expiry_min": 60,
-   "stake": 20.0,
-   "payout_pct": 0.8175,
-   "need_pct": 0.7914,
-   "contract_id": 24733128579,
-   "buy_price": 20.0,
-   "payout": 36.35,
-   "start_time": 1797938208,
-   "longcode": "Win payout if EUR/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
   {
    "day": "2026-12-22",
    "time": "2026-12-22T11:45:40.000451+00:00",
@@ -1116,6 +1100,25 @@
    "payout": 36.37,
    "start_time": 1797937325,
    "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 1 hour after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-22",
+   "time": "2026-12-22T11:15:40.000461+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "EURUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7914,
+   "contract_id": 24733128579,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1797938208,
+   "longcode": "Win payout if EUR/USD is strictly lower than entry spot at 1 hour after contract start time.",
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
