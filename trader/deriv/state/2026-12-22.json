@@ -1,7 +1,7 @@
 {
  "day": "2026-12-22",
  "start": 1000.0,
- "realized": -210.08999999999997,
+ "realized": -195.39999999999998,
  "open": [
   {
    "day": "2026-12-22",
@@ -66,22 +66,6 @@
    "payout": 36.36,
    "start_time": 1797948147,
    "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 30 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-22",
-   "time": "2026-12-22T14:00:40.000402+00:00",
-   "scheme": "ny_orb [15m→15м]",
-   "pair": "USDCAD",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7345,
-   "need_pct": 0.7,
-   "contract_id": 24749101299,
-   "buy_price": 20.0,
-   "payout": 34.69,
-   "start_time": 1797948151,
-   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-22",
@@ -1253,12 +1237,31 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-22",
+   "time": "2026-12-22T14:00:40.000402+00:00",
+   "scheme": "ny_orb [15m→15м]",
+   "pair": "USDCAD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7345,
+   "need_pct": 0.7,
+   "contract_id": 24749101299,
+   "buy_price": 20.0,
+   "payout": 34.69,
+   "start_time": 1797948151,
+   "longcode": "Win payout if USD/CAD is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 14.69,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 235,
+  "низкая выплата": 243,
   "схема уже в сделке": 2
  }
 }
