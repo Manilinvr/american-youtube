@@ -1,7 +1,7 @@
 {
  "day": "2026-12-22",
  "start": 1000.0,
- "realized": -66.43999999999998,
+ "realized": -86.43999999999998,
  "open": [
   {
    "day": "2026-12-22",
@@ -82,22 +82,6 @@
    "payout": 36.35,
    "start_time": 1797937320,
    "longcode": "Win payout if NZD/USD is strictly lower than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-22",
-   "time": "2026-12-22T11:00:40.000422+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "EURGBP",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.7265,
-   "need_pct": 0.7,
-   "contract_id": 24731731939,
-   "buy_price": 20.0,
-   "payout": 34.21,
-   "start_time": 1797937323,
-   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-22",
@@ -1082,12 +1066,31 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-22",
+   "time": "2026-12-22T11:00:40.000422+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "EURGBP",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7265,
+   "need_pct": 0.7,
+   "contract_id": 24731731939,
+   "buy_price": 20.0,
+   "payout": 34.21,
+   "start_time": 1797937323,
+   "longcode": "Win payout if EUR/GBP is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 198,
+  "низкая выплата": 214,
   "схема уже в сделке": 2
  }
 }
