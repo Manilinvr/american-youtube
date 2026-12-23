@@ -34,12 +34,76 @@
    "payout": 36.35,
    "start_time": 1798009333,
    "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T07:15:40.000425+00:00",
+   "scheme": "asian_sweep_reversal [15m→15м]",
+   "pair": "USDCHF",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8095,
+   "need_pct": 0.7,
+   "contract_id": 24824918599,
+   "buy_price": 20.0,
+   "payout": 36.19,
+   "start_time": 1798010168,
+   "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T07:15:40.000425+00:00",
+   "scheme": "asian_sweep_reversal [15m→30м]",
+   "pair": "USDCHF",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.7855,
+   "need_pct": 0.7,
+   "contract_id": 24824918839,
+   "buy_price": 20.0,
+   "payout": 35.71,
+   "start_time": 1798010169,
+   "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T07:15:40.000425+00:00",
+   "scheme": "asian_sweep_reversal [15m→60м]",
+   "pair": "USDCHF",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.785,
+   "need_pct": 0.7075,
+   "contract_id": 24824919899,
+   "buy_price": 20.0,
+   "payout": 35.7,
+   "start_time": 1798010169,
+   "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T07:15:40.000425+00:00",
+   "scheme": "london_breakout [15m→15м]",
+   "pair": "USDCAD",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.7725,
+   "need_pct": 0.7,
+   "contract_id": 24824946099,
+   "buy_price": 20.0,
+   "payout": 36.18,
+   "start_time": 1798010190,
+   "longcode": "Win payout if USD/CAD is strictly higher than entry spot at 15 minutes after contract start time."
   }
  ],
  "closed": [],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 20
+  "низкая выплата": 66
  }
 }
