@@ -2,7 +2,56 @@
  "day": "2026-12-23",
  "start": 1000.0,
  "realized": -233.8,
- "open": [],
+ "open": [
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T10:00:40.000405+00:00",
+   "scheme": "bb_fade_range [1h→60м]",
+   "pair": "USDJPY",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.8057,
+   "contract_id": 24839106299,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1798020075,
+   "longcode": "Win payout if USD/JPY is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T10:00:40.000405+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8085,
+   "need_pct": 0.7,
+   "contract_id": 24839111179,
+   "buy_price": 20.0,
+   "payout": 36.17,
+   "start_time": 1798020078,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T10:00:40.000405+00:00",
+   "scheme": "elder_triple_screen [15m→60м]",
+   "pair": "GBPUSD",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7,
+   "contract_id": 24839112319,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1798020079,
+   "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
+  }
+ ],
  "closed": [
   {
    "day": "2026-12-23",
@@ -369,6 +418,6 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 119
+  "низкая выплата": 131
  }
 }
