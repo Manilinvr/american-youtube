@@ -50,6 +50,38 @@
    "payout": 36.35,
    "start_time": 1798020079,
    "longcode": "Win payout if GBP/USD is strictly lower than entry spot at 1 hour after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T10:15:40.000423+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "USDCHF",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.9225,
+   "need_pct": 0.7978,
+   "contract_id": 24840428019,
+   "buy_price": 20.0,
+   "payout": 38.45,
+   "start_time": 1798020979,
+   "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 15 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T10:15:40.000423+00:00",
+   "scheme": "inside_bar_breakout [15m→30м]",
+   "pair": "USDCHF",
+   "side": "PUT",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8175,
+   "need_pct": 0.7409,
+   "contract_id": 24840430159,
+   "buy_price": 20.0,
+   "payout": 36.35,
+   "start_time": 1798020980,
+   "longcode": "Win payout if USD/CHF is strictly lower than entry spot at 30 minutes after contract start time."
   }
  ],
  "closed": [
@@ -418,6 +450,6 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 131
+  "низкая выплата": 137
  }
 }
