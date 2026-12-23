@@ -1,7 +1,7 @@
 {
  "day": "2026-12-23",
  "start": 1000.0,
- "realized": -270.32000000000005,
+ "realized": -234.85000000000002,
  "open": [
   {
    "day": "2026-12-23",
@@ -22,22 +22,6 @@
   {
    "day": "2026-12-23",
    "time": "2026-12-23T11:15:40.000424+00:00",
-   "scheme": "elder_triple_screen [15m→15м]",
-   "pair": "USDCHF",
-   "side": "CALL",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.8645,
-   "need_pct": 0.7,
-   "contract_id": 24845296779,
-   "buy_price": 20.0,
-   "payout": 37.17,
-   "start_time": 1798024578,
-   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 15 minutes after contract start time."
-  },
-  {
-   "day": "2026-12-23",
-   "time": "2026-12-23T11:15:40.000424+00:00",
    "scheme": "elder_triple_screen [15m→60м]",
    "pair": "USDCHF",
    "side": "CALL",
@@ -50,22 +34,6 @@
    "payout": 35.73,
    "start_time": 1798024579,
    "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-23",
-   "time": "2026-12-23T11:15:40.000424+00:00",
-   "scheme": "inside_bar_breakout [15m→15м]",
-   "pair": "AUDUSD",
-   "side": "PUT",
-   "expiry_min": 15,
-   "stake": 20.0,
-   "payout_pct": 0.915,
-   "need_pct": 0.7978,
-   "contract_id": 24845300619,
-   "buy_price": 20.0,
-   "payout": 38.3,
-   "start_time": 1798024581,
-   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time."
   },
   {
    "day": "2026-12-23",
@@ -696,12 +664,50 @@
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T11:15:40.000424+00:00",
+   "scheme": "elder_triple_screen [15m→15м]",
+   "pair": "USDCHF",
+   "side": "CALL",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.8645,
+   "need_pct": 0.7,
+   "contract_id": 24845296779,
+   "buy_price": 20.0,
+   "payout": 37.17,
+   "start_time": 1798024578,
+   "longcode": "Win payout if USD/CHF is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": 17.17,
+   "status": "won",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-23",
+   "time": "2026-12-23T11:15:40.000424+00:00",
+   "scheme": "inside_bar_breakout [15m→15м]",
+   "pair": "AUDUSD",
+   "side": "PUT",
+   "expiry_min": 15,
+   "stake": 20.0,
+   "payout_pct": 0.915,
+   "need_pct": 0.7978,
+   "contract_id": 24845300619,
+   "buy_price": 20.0,
+   "payout": 38.3,
+   "start_time": 1798024581,
+   "longcode": "Win payout if AUD/USD is strictly lower than entry spot at 15 minutes after contract start time.",
+   "profit": 18.3,
+   "status": "won",
+   "exit_spot": null
   }
  ],
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 170,
-  "схема уже в сделке": 3
+  "низкая выплата": 174,
+  "схема уже в сделке": 5
  }
 }
