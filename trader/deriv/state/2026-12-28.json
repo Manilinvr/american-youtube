@@ -98,6 +98,22 @@
    "payout": 36.36,
    "start_time": 1798452978,
    "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 30 minutes after contract start time."
+  },
+  {
+   "day": "2026-12-28",
+   "time": "2026-12-28T10:30:40.000403+00:00",
+   "scheme": "macd_ema200 [15m→60м]",
+   "pair": "EURGBP",
+   "side": "PUT",
+   "expiry_min": 60,
+   "stake": 20.0,
+   "payout_pct": 0.818,
+   "need_pct": 0.7914,
+   "contract_id": 25404668619,
+   "buy_price": 20.0,
+   "payout": 36.36,
+   "start_time": 1798453879,
+   "longcode": "Win payout if EUR/GBP is strictly lower than entry spot at 1 hour after contract start time."
   }
  ],
  "closed": [
@@ -599,7 +615,7 @@
  "virtual": [],
  "stopped": null,
  "skips": {
-  "низкая выплата": 81,
+  "низкая выплата": 95,
   "схема уже в сделке": 6
  }
 }
