@@ -1,7 +1,7 @@
 {
  "day": "2026-12-28",
  "start": 1000.0,
- "realized": -186.39999999999998,
+ "realized": -206.39999999999998,
  "open": [
   {
    "day": "2026-12-28",
@@ -50,22 +50,6 @@
    "payout": 36.38,
    "start_time": 1798477295,
    "longcode": "Win payout if GBP/JPY is strictly higher than entry spot at 1 hour after contract start time."
-  },
-  {
-   "day": "2026-12-28",
-   "time": "2026-12-28T17:15:40.000375+00:00",
-   "scheme": "bb_fade_range [15m→30м]",
-   "pair": "GBPUSD",
-   "side": "CALL",
-   "expiry_min": 30,
-   "stake": 20.0,
-   "payout_pct": 0.8185,
-   "need_pct": 0.7301,
-   "contract_id": 25446135239,
-   "buy_price": 20.0,
-   "payout": 36.37,
-   "start_time": 1798478188,
-   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 30 minutes after contract start time."
   },
   {
    "day": "2026-12-28",
@@ -1954,6 +1938,25 @@
    "payout": 35.04,
    "start_time": 1798478192,
    "longcode": "Win payout if NZD/USD is strictly higher than entry spot at 15 minutes after contract start time.",
+   "profit": -20.0,
+   "status": "lost",
+   "exit_spot": null
+  },
+  {
+   "day": "2026-12-28",
+   "time": "2026-12-28T17:15:40.000375+00:00",
+   "scheme": "bb_fade_range [15m→30м]",
+   "pair": "GBPUSD",
+   "side": "CALL",
+   "expiry_min": 30,
+   "stake": 20.0,
+   "payout_pct": 0.8185,
+   "need_pct": 0.7301,
+   "contract_id": 25446135239,
+   "buy_price": 20.0,
+   "payout": 36.37,
+   "start_time": 1798478188,
+   "longcode": "Win payout if GBP/USD is strictly higher than entry spot at 30 minutes after contract start time.",
    "profit": -20.0,
    "status": "lost",
    "exit_spot": null
